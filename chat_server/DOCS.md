@@ -1,6 +1,6 @@
 # Chat Server – Handbuch
 
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/gregorwolf1973)
+[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/gregorwolf1973) [![Donate using Liberapay](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/Gregor_Wolf/donate)
 
 Selbstgehosteter Messenger für Familie, WG oder Verein. Direktchats und
 Gruppen, Bilder und Dateien, Sprachnachrichten, Anrufe und Videoanrufe,
